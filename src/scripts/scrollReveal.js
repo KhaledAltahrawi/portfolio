@@ -1,14 +1,30 @@
+import ScrollReveal from "scrollreveal";
+
 export default function initScrollReveal(targetElements, defaultProps) {
   try {
-    const prefersReducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (prefersReducedMotion) return;
+    const prefersReducedMotion =
+      window.matchMedia &&
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (prefersReducedMotion) {
+      document.querySelectorAll(".load-hidden").forEach((el) => {
+        el.classList.remove("load-hidden");
+      });
+      return;
+    }
   } catch (e) {}
 
-  if (!targetElements.length) return;
+  if (!targetElements || !targetElements.length) return;
 
-  ScrollReveal({ reset: false });
+  try {
+    const sr = ScrollReveal({ reset: false });
 
-  targetElements.forEach(({ element, animation }) => {
-    ScrollReveal().reveal(element, Object.assign({}, defaultProps, animation));
-  });
+    targetElements.forEach(({ element, animation }) => {
+      sr.reveal(element, Object.assign({}, defaultProps, animation));
+    });
+  } catch (err) {
+    console.warn("ScrollReveal initialization error:", err);
+    document.querySelectorAll(".load-hidden").forEach((el) => {
+      el.classList.remove("load-hidden");
+    });
+  }
 }

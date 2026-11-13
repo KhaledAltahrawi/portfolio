@@ -101,6 +101,27 @@
   }
 }
 
+/* Secondary Outline Button */
+.cta-btn--outline {
+  color: $dark-blue-text;
+  border: 2px solid rgba(39, 35, 65, 0.2);
+  background: transparent;
+
+  &::after {
+    background: rgba(39, 35, 65, 0.05);
+  }
+
+  &:hover {
+    color: $primary-color;
+    border-color: $primary-color;
+    text-decoration: none;
+
+    &::after {
+      width: 100%;
+    }
+  }
+}
+
 /* Arrow Button */
 .up i {
   color: #272727;

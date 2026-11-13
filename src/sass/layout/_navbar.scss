@@ -1,0 +1,114 @@
+/* Modern Sticky Navbar */
+.custom-navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  padding: 1.6rem 0;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  transition: all 0.3s ease;
+
+  .nav-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .nav-brand {
+    font-size: 2rem;
+    font-weight: 700;
+    color: $dark-blue-text;
+    text-decoration: none;
+    letter-spacing: -0.5px;
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+
+    .brand-accent {
+      background: linear-gradient(135deg, $primary-color 0%, $secondary-color 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    &:hover {
+      text-decoration: none;
+    }
+  }
+
+  .nav-menu {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 2rem;
+
+    @include respond(tab-port) {
+      display: none;
+    }
+
+    .nav-item {
+      .nav-link {
+        font-size: 1.45rem;
+        font-weight: 600;
+        color: $dark-grey;
+        text-decoration: none;
+        padding: 0.4rem 0;
+        position: relative;
+        transition: color 0.2s ease;
+
+        &::after {
+          content: "";
+          position: absolute;
+          bottom: 0;
+          left: 0;
+          width: 0%;
+          height: 2px;
+          background: linear-gradient(135deg, $primary-color, $secondary-color);
+          transition: width 0.3s ease;
+        }
+
+        &:hover {
+          color: $primary-color;
+          text-decoration: none;
+
+          &::after {
+            width: 100%;
+          }
+        }
+      }
+    }
+  }
+
+  .nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+
+    .nav-btn-resume {
+      font-size: 1.4rem;
+      font-weight: 600;
+      padding: 0.8rem 1.8rem;
+      border-radius: 50px;
+      color: $white-color;
+      background: linear-gradient(135deg, $primary-color 0%, $secondary-color 100%);
+      text-decoration: none;
+      box-shadow: 0 4px 12px rgba(218, 68, 83, 0.22);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+
+      &:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 16px rgba(218, 68, 83, 0.35);
+        color: $white-color;
+        text-decoration: none;
+      }
+    }
+  }
+}

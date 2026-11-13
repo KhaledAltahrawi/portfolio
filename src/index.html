@@ -1,50 +1,38 @@
-<!--
-  Hello!
-  -
-  Simplefolio is a clean and responsive portfolio template for Developers!
-  Created by Jacobo Martinez.
-  -
-  Github Repo: https://github.com/cobiwave/simplefolio/
-  Readme: https://github.com/cobiwave/simplefolio/README.md
-  -
-  For business & inquires, contact me -> jacobojavier98@gmail.com
--->
 <!DOCTYPE html>
-<html class="sr" lang="en">
+<html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
     <link rel="shortcut icon" type="image/png" href="assets/favicon.png" />
-    <title>Khaled Altahrawi | Software Engineer</title>
+    <title>Khaled Altahrawi | IT Support & Operations Professional</title>
 
     <meta
       name="keywords"
-      content="Khaled Altahrawi, Software Engineer, Python, React, Data Analysis, Toronto, Web Development, Backend Development"
+      content="Khaled Altahrawi, IT Support, IT Operations, Software Engineering, Troubleshooting, Windows, Networking, Python, SQL, Toronto"
     />
     <meta
       name="description"
-      content="Khaled Altahrawi - Software Engineering Graduate with a passion for building innovative web applications and analyzing data. Based in Toronto."
+      content="Khaled Altahrawi - IT Support & Operations Professional with a background in Software Engineering and Computer Science. Based in Toronto, Canada."
     />
 
+    <!-- Font Awesome 6 Icons -->
     <link
       rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
     />
     <link rel="stylesheet" href="styles.scss" />
 
-    <script
-      defer
-      src="https://unpkg.com/scrollreveal@4.0.0/dist/scrollreveal.min.js"
-    ></script>
-
-    <!-- ✅ Canonical & OG for GitHub Pages -->
+    <!-- Canonical & OG Tags -->
     <link rel="canonical" href="https://KhaledAltahrawi.github.io/portfolio/" />
-    <meta property="og:title" content="Khaled Altahrawi | Software Engineer" />
+    <meta
+      property="og:title"
+      content="Khaled Altahrawi | IT Support & Operations Professional"
+    />
     <meta
       property="og:description"
-      content="Khaled Altahrawi - Software Engineering Graduate with a passion for building innovative web applications and analyzing data. Based in Toronto."
+      content="IT Support & Operations Professional with a Background in Software Engineering. Toronto, ON, Canada."
     />
     <meta property="og:type" content="website" />
     <meta
@@ -57,7 +45,7 @@
     />
     <meta name="twitter:card" content="summary_large_image" />
 
-    <!-- ✅ JSON-LD (Person) -->
+    <!-- JSON-LD (Person) -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -68,40 +56,103 @@
           "https://www.linkedin.com/in/khaledaltahrawi/",
           "https://github.com/KhaledAltahrawi"
         ],
-        "jobTitle": "Software Engineer"
+        "jobTitle": "IT Support & Operations Professional",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Toronto",
+          "addressRegion": "ON",
+          "addressCountry": "Canada"
+        }
       }
     </script>
   </head>
   <body>
     <div id="top"></div>
 
-    <!-- **** Hero Section **** -->
+    <!-- **** 1. Navigation Bar **** -->
+    <nav class="custom-navbar">
+      <div class="container nav-container">
+        <a class="nav-brand" href="#top">
+          Khaled<span class="brand-accent">.dev</span>
+        </a>
+        <ul class="nav-menu">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+          <a
+            class="nav-btn-resume"
+            href="assets/Khaled-Altahrawi.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <i class="fa-solid fa-file-pdf"></i> Resume
+          </a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- **** 2. Hero Section **** -->
     <section id="hero" class="jumbotron">
       <div class="container">
+        <div class="hero-status load-hidden">
+          <span class="status-indicator"></span>
+          <span>IT Support & Operations Professional | Toronto, ON, Canada</span>
+        </div>
         <h1 class="hero-title load-hidden">
-          Hi, my name is <span class="text-color-main">Khaled Altahrawi</span>
-          <br />
-          I’m a Software Engineering graduate passionate about problem-solving
-          and committed to building efficient, well-designed software solutions.
+          Hi, I’m <span class="text-color-main">Khaled Altahrawi</span>
+          <span class="hero-role">IT Support & Operations Professional</span>
+          <span class="hero-role-sub">With a Background in Software Engineering</span>
         </h1>
-        <p class="hero-cta load-hidden">
-          <a rel="noreferrer" class="cta-btn cta-btn--hero" href="#about">
-            Learn more
-          </a>
+        <p class="hero-description load-hidden">
+          My experience combines IT support, technical troubleshooting, and business operations. With an academic background in computer science and software engineering, I bring together technical knowledge, problem-solving, and practical operational experience.
         </p>
+        <div class="hero-actions load-hidden">
+          <a class="cta-btn cta-btn--hero" href="#experience">
+            Explore My Work
+          </a>
+          <a class="cta-btn cta-btn--outline" href="#contact">
+            Get in Touch
+          </a>
+        </div>
+        <div class="hero-socials load-hidden">
+          <a
+            href="https://github.com/KhaledAltahrawi"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="GitHub Profile"
+          >
+            <i class="fa-brands fa-github"></i>
+          </a>
+          <a
+            href="https://www.linkedin.com/in/khaledaltahrawi/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="LinkedIn Profile"
+          >
+            <i class="fa-brands fa-linkedin"></i>
+          </a>
+          <a href="mailto:Khaled.tahrawi16@gmail.com" aria-label="Email Me">
+            <i class="fa-solid fa-envelope"></i>
+          </a>
+        </div>
       </div>
     </section>
     <!-- /END Hero Section -->
 
-    <!-- **** About Section **** -->
+    <!-- **** 3. About Section **** -->
     <section id="about">
       <div class="container">
-        <h2 class="section-title load-hidden">About me</h2>
-        <div class="row about-wrapper">
-          <div class="col-md-6 col-sm-12">
-            <div class="about-wrapper__image load-hidden">
+        <h2 class="section-title">About Me</h2>
+        <div class="row about-wrapper align-items-center">
+          <div class="col-md-5 col-sm-12">
+            <div class="about-wrapper__image">
               <img
-                alt="Profile Image"
+                alt="Khaled Altahrawi"
                 class="img-fluid rounded shadow-lg"
                 decoding="async"
                 height="600"
@@ -110,31 +161,21 @@
               />
             </div>
           </div>
-          <div class="col-md-6 col-sm-12">
-            <div class="about-wrapper__info load-hidden">
+          <div class="col-md-7 col-sm-12">
+            <div class="about-wrapper__info">
               <p class="about-wrapper__info-text">
-                I hold a B.Sc. in Computer Science and a Diploma in Software
-                Engineering Technician from Centennial College. My background
-                includes backend development with Python and Oracle PL/SQL,
-                along with growing expertise in data analysis and modern web
-                development.
+                I hold a <strong>Bachelor's degree in Computer Science</strong> and a <strong>Diploma in Software Engineering Technician</strong> from Centennial College. My professional experience combines IT support and technical responsibilities with business operations and administrative coordination.
               </p>
               <p class="about-wrapper__info-text">
-                I focus on building real-world projects that combine
-                functionality, performance, and clean design. Outside of work, I
-                enjoy problem-solving, experimenting with DevOps tools, and
-                contributing to meaningful applications.
+                Throughout my work experience, I have been involved in supporting computers, devices, network connectivity, and business systems, alongside responsibilities involving reporting, documentation, supplier coordination, and day-to-day operational activities.
               </p>
-              <span class="d-flex mt-3">
-                <a
-                  class="cta-btn cta-btn--resume"
-                  href="assets/Khaled-Altahrawi.pdf"
-                  target="_blank"
-                  rel="noreferrer noopener"
-                >
-                  View Resume
-                </a>
-              </span>
+              <p class="about-wrapper__info-text">
+                My software engineering background provides additional knowledge of programming, databases, and data analysis, which I have applied through academic and personal projects.
+              </p>
+              <p class="about-wrapper__info-text">
+                I am interested in opportunities across IT support, technical operations, and related technology fields where I can combine technical problem-solving with practical business and operational needs.
+              </p>
+
             </div>
           </div>
         </div>
@@ -142,94 +183,251 @@
     </section>
     <!-- /END About Section -->
 
-    <!-- **** Projects Section **** -->
-    <section id="projects">
+    <!-- **** 4. Professional Experience Section **** -->
+    <section id="experience">
       <div class="container">
-        <div class="project-wrapper">
-          <h2 class="section-title dark-blue-text">Projects</h2>
+        <h2 class="section-title">Professional Experience</h2>
+        <p class="experience-subtitle">
+          A proven track record spanning IT support, business operations, and software engineering internships.
+        </p>
 
-          <!-- Project 1 -->
-          <div class="row">
-            <div class="col-lg-4 col-sm-12">
-              <div class="project-wrapper__text load-hidden">
-                <h3 class="project-wrapper__text-title">Pong Game (Pygame)</h3>
-                <div>
-                  <p class="mb-4">
-                    A classic Pong game built using Python and Pygame. A fun
-                    practice project to strengthen game loops, collision logic,
-                    and GitHub workflow.
-                  </p>
+        <div class="experience-timeline">
+          <!-- Experience 1 -->
+          <div class="experience-card">
+            <div class="experience-card__header">
+              <div>
+                <h3 class="experience-card__role">IT Officer</h3>
+                <div class="experience-card__company">
+                  <i class="fa-solid fa-building me-1"></i> Sidney Apparels L.L.C.
                 </div>
-                <a
-                  class="cta-btn cta-btn--hero"
-                  href="https://github.com/KhaledAltahrawi/pong-game"
-                  target="_blank"
-                  rel="noreferrer noopener"
-                >
-                  GitHub
-                </a>
+              </div>
+              <div class="experience-card__date">
+                <i class="fa-regular fa-calendar-days"></i> Dec 2025 – September 2026
               </div>
             </div>
-            <div class="col-lg-8 col-sm-12">
-              <div class="project-wrapper__image load-hidden">
-                <a
-                  href="https://github.com/KhaledAltahrawi/pong-game"
-                  target="_blank"
-                  rel="noreferrer noopener"
-                >
-                  <div
-                    class="thumbnail rounded js-tilt"
-                    data-tilt
-                    data-tilt-glare="true"
-                    data-tilt-max="4"
-                    data-tilt-max-glare="0.5"
-                  >
-                    <img
-                      alt="Pong Game screenshot"
-                      class="img-fluid"
-                      decoding="async"
-                      loading="lazy"
-                      width="997"
-                      height="781"
-                      src="assets/Pong-game.png"
-                    />
-                  </div>
-                </a>
+            <p class="experience-card__summary">
+              Worked across IT support and operational activities within a manufacturing environment.
+            </p>
+            <ul class="experience-card__list">
+              <li>Assisted with troubleshooting and supporting computers, devices, network connectivity, and business systems.</li>
+              <li>Supported the use of ERP and other digital tools in daily operations.</li>
+              <li>Helped organize operational records, gather information, and prepare reports.</li>
+              <li>Coordinated with internal departments and suppliers to follow up on technical and purchasing requirements.</li>
+              <li>Researched suppliers, compared prices, and followed up on purchase requests.</li>
+            </ul>
+          </div>
+
+          <!-- Experience 2 -->
+          <div class="experience-card">
+            <div class="experience-card__header">
+              <div>
+                <h3 class="experience-card__role">Operations Manager / Coordinator</h3>
+                <div class="experience-card__company">
+                  <i class="fa-solid fa-building me-1"></i> Wadi Al Ghadaf
+                </div>
               </div>
+              <div class="experience-card__date">
+                <i class="fa-regular fa-calendar-days"></i> June 2018 – July 2023
+              </div>
+            </div>
+            <p class="experience-card__summary">
+              Coordinated daily business activities, workforce scheduling, and operational follow-up.
+            </p>
+            <ul class="experience-card__list">
+              <li>Coordinated daily tasks, staff schedules, and workflow to support business operations.</li>
+              <li>Followed up on production activities, orders, deliveries, and customer requirements.</li>
+              <li>Communicated with suppliers, employees, drivers, and customers to address operational needs.</li>
+              <li>Maintained records, prepared reports, and used spreadsheets to track business activities.</li>
+              <li>Assisted with resolving scheduling and day-to-day operational issues.</li>
+            </ul>
+          </div>
+
+          <!-- Experience 3 -->
+          <div class="experience-card">
+            <div class="experience-card__header">
+              <div>
+                <h3 class="experience-card__role">Software Engineering Intern</h3>
+                <div class="experience-card__company">
+                  <i class="fa-solid fa-laptop-code me-1"></i> Quest IT
+                </div>
+              </div>
+              <div class="experience-card__date">
+                <i class="fa-regular fa-calendar-days"></i> December 2024 – December 2025
+              </div>
+            </div>
+            <p class="experience-card__summary">
+              Participated in guided software development sessions and technical discussions in a hybrid environment.
+            </p>
+            <ul class="experience-card__list">
+              <li>Followed software development workflows through screen-shared development sessions.</li>
+              <li>Gained exposure to frontend and mobile development concepts using Angular and Flutter.</li>
+              <li>Developed an understanding of application structure, development practices, and collaboration within a software team.</li>
+            </ul>
+          </div>
+
+          <!-- Experience 4 -->
+          <div class="experience-card">
+            <div class="experience-card__header">
+              <div>
+                <h3 class="experience-card__role">Oracle Developer Intern</h3>
+                <div class="experience-card__company">
+                  <i class="fa-solid fa-database me-1"></i> Civil Service Bureau
+                </div>
+              </div>
+              <div class="experience-card__date">
+                <i class="fa-regular fa-calendar-days"></i> August 2017 – December 2017
+              </div>
+            </div>
+            <p class="experience-card__summary">
+              Gained practical exposure to Oracle Forms and PL/SQL.
+            </p>
+            <ul class="experience-card__list">
+              <li>Worked with database concepts and application development fundamentals.</li>
+              <li>Developed an understanding of how database-driven applications support organizational processes.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- /END Professional Experience Section -->
+
+    <!-- **** 5. Skills Section **** -->
+    <section id="skills">
+      <div class="container">
+        <h2 class="section-title">Skills & Technologies</h2>
+        <p class="skills-subtitle">
+          A combination of technical support knowledge, operational experience, and software development skills.
+        </p>
+
+        <div class="skills-grid">
+          <!-- Card 1: IT Support -->
+          <div class="skill-card">
+            <div class="skill-card__icon">
+              <i class="fa-solid fa-headset"></i>
+            </div>
+            <h3 class="skill-card__title">IT Support & Troubleshooting</h3>
+            <div class="skill-card__tags">
+              <span class="skill-card__tag"><i class="fa-solid fa-microchip"></i> Hardware & Software Troubleshooting</span>
+              <span class="skill-card__tag"><i class="fa-brands fa-windows"></i> Windows Operating Systems</span>
+              <span class="skill-card__tag"><i class="fa-solid fa-network-wired"></i> Network Connectivity Troubleshooting</span>
+              <span class="skill-card__tag"><i class="fa-solid fa-print"></i> Printers & Peripheral Devices</span>
+              <span class="skill-card__tag"><i class="fa-solid fa-sliders"></i> System Setup & Configuration</span>
+              <span class="skill-card__tag"><i class="fa-solid fa-diagram-project"></i> Basic Networking Concepts</span>
             </div>
           </div>
 
-          <!-- Project 2 -->
-          <div class="row">
-            <div class="col-lg-4 col-sm-12">
-              <div class="project-wrapper__text load-hidden">
+          <!-- Card 2: Operations & Administration -->
+          <div class="skill-card">
+            <div class="skill-card__icon">
+              <i class="fa-solid fa-briefcase"></i>
+            </div>
+            <h3 class="skill-card__title">Operations & Administration</h3>
+            <div class="skill-card__tags">
+              <span class="skill-card__tag"><i class="fa-solid fa-users-gear"></i> Operational Coordination</span>
+              <span class="skill-card__tag"><i class="fa-solid fa-file-lines"></i> Reporting & Documentation</span>
+              <span class="skill-card__tag"><i class="fa-solid fa-folder-open"></i> Records Management</span>
+              <span class="skill-card__tag"><i class="fa-solid fa-handshake"></i> Supplier Research & Coordination</span>
+              <span class="skill-card__tag"><i class="fa-solid fa-cart-shopping"></i> Purchasing Follow-up</span>
+              <span class="skill-card__tag"><i class="fa-solid fa-list-check"></i> Order & Workflow Tracking</span>
+            </div>
+          </div>
+
+          <!-- Card 3: Programming & Development -->
+          <div class="skill-card">
+            <div class="skill-card__icon">
+              <i class="fa-solid fa-code"></i>
+            </div>
+            <h3 class="skill-card__title">Programming & Development</h3>
+            <div class="skill-card__tags">
+              <span class="skill-card__tag"><i class="fa-brands fa-python"></i> Python</span>
+              <span class="skill-card__tag"><i class="fa-brands fa-js"></i> JavaScript</span>
+              <span class="skill-card__tag"><i class="fa-brands fa-php"></i> PHP</span>
+              <span class="skill-card__tag"><i class="fa-brands fa-java"></i> Java</span>
+              <span class="skill-card__tag"><i class="fa-solid fa-c"></i> C#</span>
+              <span class="skill-card__tag"><i class="fa-solid fa-database"></i> SQL</span>
+              <span class="skill-card__tag"><i class="fa-brands fa-html5"></i> HTML & CSS</span>
+              <span class="skill-card__tag"><i class="fa-brands fa-react"></i> React</span>
+              <span class="skill-card__tag"><i class="fa-solid fa-bolt"></i> FastAPI</span>
+            </div>
+          </div>
+
+          <!-- Card 4: Data, Databases & Tools -->
+          <div class="skill-card">
+            <div class="skill-card__icon">
+              <i class="fa-solid fa-database"></i>
+            </div>
+            <h3 class="skill-card__title">Data, Databases & Tools</h3>
+            <div class="skill-card__tags">
+              <span class="skill-card__tag"><i class="fa-solid fa-table"></i> Pandas</span>
+              <span class="skill-card__tag"><i class="fa-solid fa-chart-line"></i> Matplotlib</span>
+              <span class="skill-card__tag"><i class="fa-solid fa-chart-bar"></i> Plotly</span>
+              <span class="skill-card__tag"><i class="fa-solid fa-database"></i> Oracle PL/SQL</span>
+              <span class="skill-card__tag"><i class="fa-solid fa-server"></i> PostgreSQL</span>
+              <span class="skill-card__tag"><i class="fa-solid fa-database"></i> MySQL</span>
+              <span class="skill-card__tag"><i class="fa-solid fa-hard-drive"></i> SQLite</span>
+              <span class="skill-card__tag"><i class="fa-brands fa-git-alt"></i> Git & GitHub</span>
+              <span class="skill-card__tag"><i class="fa-brands fa-docker"></i> Docker</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- /END Skills Section -->
+
+    <!-- **** 6. Featured Projects Section **** -->
+    <section id="projects">
+      <div class="container">
+        <div class="project-wrapper">
+          <h2 class="section-title dark-blue-text">Featured Projects</h2>
+
+          <!-- Project 1: Study Permit Analysis -->
+          <div class="row align-items-center">
+            <div class="col-lg-5 col-sm-12">
+              <div class="project-wrapper__text">
                 <h3 class="project-wrapper__text-title">
-                  Study Permit Data Analysis
+                  Canadian Study Permit Data Analysis
                 </h3>
-                <div>
-                  <p class="mb-4">
-                    Analyzed Canadian study permit data (2015–Jan 2025) to
-                    identify trends, top source countries, monthly patterns, and
-                    year-over-year changes using Python, Pandas, Matplotlib, and
-                    Plotly.
-                  </p>
+                <div class="project-tags">
+                  <span class="project-tag"><i class="fa-brands fa-python me-1"></i> Python</span>
+                  <span class="project-tag">Pandas</span>
+                  <span class="project-tag">Matplotlib</span>
+                  <span class="project-tag">Plotly</span>
+                  <span class="project-tag">Exploratory Data Analysis</span>
                 </div>
-                <a
-                  class="cta-btn cta-btn--hero"
-                  href="https://github.com/KhaledAltahrawi/study-permits-analysis"
-                  target="_blank"
-                  rel="noreferrer noopener"
-                >
-                  GitHub
-                </a>
+                <div>
+                  <p class="mb-3">
+                    An exploratory data analysis project examining Canadian study permit issuance statistics from 2015 to January 2025.
+                  </p>
+                  <p class="mb-3 text-muted" style="font-size: 1.45rem;">
+                    The project involved preparing and analyzing datasets to identify trends, changes in permit volumes, and differences across source countries and time periods.
+                  </p>
+                  <p class="fw-bold mb-2" style="font-size: 1.45rem; color: #334155;">Key Areas:</p>
+                  <ul class="project-bullets">
+                    <li>Data cleaning and preparation</li>
+                    <li>Exploratory data analysis</li>
+                    <li>Trend identification and comparison</li>
+                    <li>Data visualization</li>
+                    <li>Presenting findings through charts and visual summaries</li>
+                  </ul>
+                </div>
+                <div class="project-links">
+                  <a
+                    class="cta-btn cta-btn--hero"
+                    href="https://github.com/KhaledAltahrawi/study-permits-analysis"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <i class="fa-brands fa-github me-1"></i> View Code & Analysis
+                  </a>
+                </div>
               </div>
             </div>
-            <div class="col-lg-8 col-sm-12">
-              <div class="project-wrapper__image load-hidden">
+            <div class="col-lg-7 col-sm-12">
+              <div class="project-wrapper__image">
                 <a
                   href="https://github.com/KhaledAltahrawi/study-permits-analysis"
                   target="_blank"
-                  rel="noreferrer noopener"
+                  rel="noopener noreferrer"
                 >
                   <div
                     class="thumbnail rounded js-tilt"
@@ -239,7 +437,7 @@
                     data-tilt-max-glare="0.5"
                   >
                     <img
-                      alt="Study Permit Analysis visualization"
+                      alt="Canadian Study Permit Data Analysis"
                       class="img-fluid"
                       decoding="async"
                       loading="lazy"
@@ -252,63 +450,281 @@
               </div>
             </div>
           </div>
+
+          <!-- Project 2: Pong Game -->
+          <div class="row align-items-center">
+            <div class="col-lg-5 col-sm-12">
+              <div class="project-wrapper__text">
+                <h3 class="project-wrapper__text-title">Pong Game</h3>
+                <div class="project-tags">
+                  <span class="project-tag"><i class="fa-brands fa-python me-1"></i> Python</span>
+                  <span class="project-tag">Pygame</span>
+                  <span class="project-tag">Object-Oriented Programming</span>
+                </div>
+                <div>
+                  <p class="mb-3">
+                    A classic two-player arcade game developed using Python and Pygame.
+                  </p>
+                  <p class="mb-3 text-muted" style="font-size: 1.45rem;">
+                    The project applies programming fundamentals to implement game mechanics, real-time interaction, and collision handling.
+                  </p>
+                  <p class="fw-bold mb-2" style="font-size: 1.45rem; color: #334155;">Key Features:</p>
+                  <ul class="project-bullets">
+                    <li>Two-player paddle controls</li>
+                    <li>Ball movement and collision detection</li>
+                    <li>Dynamic scoring system</li>
+                    <li>Keyboard event handling</li>
+                    <li>Game loop and state management</li>
+                  </ul>
+                </div>
+                <div class="project-links">
+                  <a
+                    class="cta-btn cta-btn--hero"
+                    href="https://github.com/KhaledAltahrawi/pong-game"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <i class="fa-brands fa-github me-1"></i> View Source Code
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-7 col-sm-12">
+              <div class="project-wrapper__image">
+                <a
+                  href="https://github.com/KhaledAltahrawi/pong-game"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <div
+                    class="thumbnail rounded js-tilt"
+                    data-tilt
+                    data-tilt-glare="true"
+                    data-tilt-max="4"
+                    data-tilt-max-glare="0.5"
+                  >
+                    <img
+                      alt="Pong Game"
+                      class="img-fluid"
+                      decoding="async"
+                      loading="lazy"
+                      width="997"
+                      height="781"
+                      src="assets/Pong-game.png"
+                    />
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
-    <!-- /END Projects Section -->
+    <!-- /END Featured Projects Section -->
 
-    <!-- **** Contact Section **** -->
+    <!-- **** 7. Education & Professional Development Section **** -->
+    <section id="education">
+      <div class="container">
+        <h2 class="section-title">Education & Development</h2>
+        <p class="education-subtitle">
+          Academic degrees in Computer Science and Software Engineering, supplemented by continuous professional learning.
+        </p>
+
+        <div class="row g-4">
+          <!-- Education Column -->
+          <div class="col-lg-6 col-md-12">
+            <h3 class="fw-bold mb-4 text-start" style="font-size: 2.2rem; color: #0f172a;">
+              <i class="fa-solid fa-graduation-cap me-2 text-primary"></i> Education
+            </h3>
+
+            <!-- Unified Education Card -->
+            <div class="education-card">
+              <!-- Degree 1: Centennial College -->
+              <div class="education-item">
+                <div class="education-item__icon">
+                  <i class="fa-solid fa-award"></i>
+                </div>
+                <div class="education-item__content">
+                  <h4 class="education-item__title">Diploma in Software Engineering Technician</h4>
+                  <div class="education-item__institution">
+                    Centennial College • Toronto, ON
+                  </div>
+                  <div class="education-item__date">
+                    <i class="fa-regular fa-calendar-days"></i> Sep 2023 – Dec 2024
+                  </div>
+                </div>
+              </div>
+
+              <div class="education-divider"></div>
+
+              <!-- Degree 2: Al-Balqa Applied University -->
+              <div class="education-item">
+                <div class="education-item__icon">
+                  <i class="fa-solid fa-building-columns"></i>
+                </div>
+                <div class="education-item__content">
+                  <h4 class="education-item__title">Bachelor's Degree in Computer Science</h4>
+                  <div class="education-item__institution">
+                    Al-Balqa Applied University • As-Salt, Jordan
+                  </div>
+                  <div class="education-item__date">
+                    <i class="fa-regular fa-calendar-days"></i> Sep 2014 – Jun 2018
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Professional Development Column -->
+          <div class="col-lg-6 col-md-12">
+            <h3 class="fw-bold mb-4 text-start" style="font-size: 2.2rem; color: #0f172a;">
+              <i class="fa-solid fa-certificate me-2 text-primary"></i> Professional Development
+            </h3>
+
+            <!-- Cert 1 -->
+            <div class="cert-item">
+              <div class="cert-item__badge">
+                <i class="fa-solid fa-shield-halved"></i>
+              </div>
+              <div class="cert-item__content">
+                <h4>CompTIA A+</h4>
+                <p>Coursework Completed; Preparing for Certification Exam</p>
+              </div>
+              <div class="cert-item__status cert-item__status--completed">
+                <i class="fa-solid fa-clock-rotate-left me-1"></i> Exam Prep
+              </div>
+            </div>
+
+            <!-- Cert 2 -->
+            <div class="cert-item">
+              <div class="cert-item__badge">
+                <i class="fa-brands fa-aws"></i>
+              </div>
+              <div class="cert-item__content">
+                <h4>AWS Certified Cloud Practitioner</h4>
+                <p>Training Completed; Certification Exam Pending</p>
+              </div>
+              <div class="cert-item__status cert-item__status--pending">
+                <i class="fa-solid fa-hourglass-half me-1"></i> Exam Pending
+              </div>
+            </div>
+
+            <!-- Cert 3 -->
+            <div class="cert-item">
+              <div class="cert-item__badge">
+                <i class="fa-solid fa-brain"></i>
+              </div>
+              <div class="cert-item__content">
+                <h4>AWS Certified AI Practitioner</h4>
+                <p>Exam Preparation</p>
+              </div>
+              <div class="cert-item__status cert-item__status--pending">
+                <i class="fa-solid fa-book-open me-1"></i> Exam Prep
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- /END Education & Professional Development Section -->
+
+    <!-- **** 8. Contact Section **** -->
     <section id="contact">
       <div class="container">
-        <h2 class="section-title">Contact</h2>
+        <h2 class="section-title">Get in Touch</h2>
         <div class="contact-wrapper">
           <p class="contact-wrapper__text">
-            Interested in working together or have any questions? Feel free to
-            reach out via email.
+            I'm open to opportunities in IT support, technical operations, and related technology fields. If you have a professional opportunity or would like to discuss a project or collaboration, feel free to reach out.
           </p>
-          <a
-            class="cta-btn cta-btn--resume"
-            href="mailto:Khaled.tahrawi16@gmail.com"
-          >
-            Khaled.tahrawi16@gmail.com
-          </a>
+
+          <div class="contact-card">
+            <form id="contact-form" action="https://formspree.io/f/xbjnqvgw" method="POST">
+              <div class="row g-3">
+                <div class="col-md-6 mb-3">
+                  <input
+                    type="text"
+                    name="name"
+                    class="contact-input"
+                    placeholder="Your Name"
+                    required
+                  />
+                </div>
+                <div class="col-md-6 mb-3">
+                  <input
+                    type="email"
+                    name="email"
+                    class="contact-input"
+                    placeholder="Your Email"
+                    required
+                  />
+                </div>
+              </div>
+              <div class="mb-3">
+                <textarea
+                  name="message"
+                  class="contact-input contact-textarea"
+                  rows="4"
+                  placeholder="Your Message..."
+                  required
+                ></textarea>
+              </div>
+              <div class="text-center mt-2 mb-3">
+                <button type="submit" class="contact-btn-submit">
+                  <span>Send Message</span> <i class="fa-solid fa-paper-plane"></i>
+                </button>
+              </div>
+
+              <div class="direct-contact-info">
+                <a href="mailto:Khaled.tahrawi16@gmail.com">
+                  <i class="fa-solid fa-envelope"></i> Khaled.tahrawi16@gmail.com
+                </a>
+                <span class="text-white-50">•</span>
+                <span class="text-white">
+                  <i class="fa-solid fa-location-dot me-1"></i> Toronto, Ontario, Canada
+                </span>
+              </div>
+            </form>
+          </div>
         </div>
       </div>
     </section>
     <!-- /END Contact Section -->
 
-    <!-- **** Footer Section **** -->
+    <!-- **** 9. Footer Section **** -->
     <footer class="footer navbar-static-bottom">
       <div class="container">
-        <a class="back-to-top" href="#top" rel="noreferrer">
-          <i class="fa fa-angle-up fa-2x" aria-hidden="true"></i>
+        <a class="back-to-top" href="#top" rel="noreferrer" aria-label="Back to top">
+          <i class="fa-solid fa-angle-up fa-2x" aria-hidden="true"></i>
         </a>
         <div class="social-links">
           <a
             href="https://www.linkedin.com/in/khaledaltahrawi/"
             target="_blank"
-            rel="noreferrer noopener"
+            rel="noopener noreferrer"
+            aria-label="LinkedIn Profile"
           >
-            <i class="fa fa-linkedin fa-inverse"></i>
+            <i class="fa-brands fa-linkedin"></i>
           </a>
           <a
             href="https://github.com/KhaledAltahrawi"
             target="_blank"
-            rel="noreferrer noopener"
+            rel="noopener noreferrer"
+            aria-label="GitHub Profile"
           >
-            <i class="fa fa-github fa-inverse"></i>
+            <i class="fa-brands fa-github"></i>
+          </a>
+          <a
+            href="mailto:Khaled.tahrawi16@gmail.com"
+            aria-label="Email Me"
+          >
+            <i class="fa-solid fa-envelope"></i>
           </a>
         </div>
         <hr />
         <p class="footer__text">
-          © 2025 Khaled Altahrawi | Portfolio based on the Simplefolio template
-          by
-          <a
-            href="https://github.com/cobiwave"
-            target="_blank"
-            rel="noreferrer noopener"
-            >Jacobo Martínez</a
-          >
+          Designed and developed by Khaled Altahrawi.
+          <br />
+          © 2026 Khaled Altahrawi. All rights reserved.
         </p>
       </div>
     </footer>

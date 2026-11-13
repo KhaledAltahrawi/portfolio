@@ -44,6 +44,38 @@ export const targetElements = [
     },
   },
   {
+    element: ".experience-card",
+    animation: {
+      delay: 350,
+      interval: 100,
+      origin: "bottom",
+    },
+  },
+  {
+    element: ".skill-card",
+    animation: {
+      delay: 400,
+      interval: 150,
+      origin: "bottom",
+    },
+  },
+  {
+    element: ".education-card",
+    animation: {
+      delay: 400,
+      interval: 150,
+      origin: "bottom",
+    },
+  },
+  {
+    element: ".cert-item",
+    animation: {
+      delay: 350,
+      interval: 100,
+      origin: "bottom",
+    },
+  },
+  {
     element: ".project-wrapper__text",
     animation: {
       delay: 500,

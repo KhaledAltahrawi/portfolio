@@ -4,18 +4,15 @@
     $primary-color 0%,
     $secondary-color 100%
   );
-  -webkit-clip-path: polygon(0 15vh, 100% 0, 100% 100%, 0 100%);
-  clip-path: polygon(0 15vh, 100% 0, 100% 100%, 0 100%);
-  padding: 15rem 0 10rem 0;
-  margin-top: -10rem;
-  margin-bottom: -1px;
+  padding: 12rem 0 10rem 0;
   color: $white-color;
 
   @include respond(tab-land) {
     padding: 10rem 0;
-    clip-path: none;
-    margin-top: 0;
-    -webkit-clip-path: none;
+  }
+
+  .section-title {
+    color: $white-color;
   }
 
   .contact-wrapper {
@@ -24,15 +21,105 @@
     backface-visibility: hidden;
 
     &__text {
-      margin-bottom: 2.5rem;
+      font-size: 2rem;
+      margin-bottom: 3.5rem;
+      max-width: 650px;
+      margin-left: auto;
+      margin-right: auto;
+      line-height: 1.6;
+      text-align: center;
     }
 
-    &__text,
-    a {
-      font-size: 2.4rem;
+    .contact-card {
+      max-width: 640px;
+      margin: 0 auto;
+      background: rgba(255, 255, 255, 0.12);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 16px;
+      padding: 3.5rem;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
 
       @include respond(phone) {
-        font-size: 2rem;
+        padding: 2.2rem 1.6rem;
+      }
+
+      .contact-input {
+        width: 100%;
+        padding: 1.4rem 1.6rem;
+        background: rgba(255, 255, 255, 0.95);
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        border-radius: 8px;
+        font-size: 1.5rem;
+        color: $dark-blue-text;
+        outline: none;
+        transition: all 0.2s ease;
+
+        &::placeholder {
+          color: #9ca3af;
+        }
+
+        &:focus {
+          background: #ffffff;
+          box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.3);
+          border-color: $white-color;
+        }
+      }
+
+      .contact-textarea {
+        resize: vertical;
+        min-height: 120px;
+      }
+
+      .contact-btn-submit {
+        background: $white-color;
+        color: $secondary-color;
+        font-weight: 700;
+        font-size: 1.6rem;
+        padding: 1.2rem 2.8rem;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.8rem;
+        transition: all 0.2s ease;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+
+        &:hover {
+          transform: translateY(-2px);
+          box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+          background: #fdfdfd;
+          color: $primary-color;
+        }
+      }
+
+      .direct-contact-info {
+        margin-top: 3rem;
+        padding-top: 2rem;
+        border-top: 1px solid rgba(255, 255, 255, 0.2);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 2rem;
+        flex-wrap: wrap;
+
+        a {
+          color: $white-color;
+          font-size: 1.5rem;
+          font-weight: 600;
+          text-decoration: none;
+          display: inline-flex;
+          align-items: center;
+          gap: 0.6rem;
+          transition: opacity 0.2s ease;
+
+          &:hover {
+            opacity: 0.85;
+            text-decoration: underline;
+          }
+        }
       }
     }
   }
