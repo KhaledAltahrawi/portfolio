@@ -49,6 +49,32 @@
 
     @include respond(tab-port) {
       display: none;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      right: 0;
+      background: rgba(255, 255, 255, 0.98);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      flex-direction: column;
+      padding: 2rem 0;
+      gap: 1.5rem;
+      border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+
+      &.is-active {
+        display: flex;
+      }
+
+      .nav-item {
+        text-align: center;
+        width: 100%;
+        .nav-link {
+          display: inline-block;
+          font-size: 1.6rem;
+          padding: 0.6rem 2rem;
+        }
+      }
     }
 
     .nav-item {
@@ -97,7 +123,7 @@
       color: $white-color;
       background: linear-gradient(135deg, $primary-color 0%, $secondary-color 100%);
       text-decoration: none;
-      box-shadow: 0 4px 12px rgba(218, 68, 83, 0.22);
+      box-shadow: 0 4px 12px rgba(79, 70, 229, 0.25);
       transition: transform 0.2s ease, box-shadow 0.2s ease;
       display: inline-flex;
       align-items: center;
@@ -105,9 +131,29 @@
 
       &:hover {
         transform: translateY(-2px);
-        box-shadow: 0 6px 16px rgba(218, 68, 83, 0.35);
+        box-shadow: 0 6px 16px rgba(79, 70, 229, 0.35);
         color: $white-color;
         text-decoration: none;
+      }
+    }
+
+    .nav-toggle {
+      display: none;
+      background: transparent;
+      border: none;
+      font-size: 2rem;
+      color: $dark-blue-text;
+      cursor: pointer;
+      padding: 0.4rem;
+      line-height: 1;
+      transition: color 0.2s ease;
+
+      @include respond(tab-port) {
+        display: block;
+      }
+
+      &:hover {
+        color: $primary-color;
       }
     }
   }
